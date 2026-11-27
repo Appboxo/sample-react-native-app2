@@ -9,7 +9,10 @@ import React from 'react';
 import { View, StyleSheet } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import Boxo from '@appboxo/react-native-sdk';
-import type { BoxoPaymentEvent } from '@appboxo/react-native-sdk';
+import type {
+  BoxoPaymentEvent,
+  MiniappCodeChallenge,
+} from '@appboxo/react-native-sdk';
 import { BottomTabBar } from './src/components/BottomTabBar';
 import type { TabRoute } from './src/navigation/tabRoutes';
 import { HomeTab } from './src/screens/HomeTab';
@@ -75,8 +78,11 @@ const App = () => {
       onResume: (appId: string) => console.log(appId, 'onResume'),
       onClose: (appId: string) => console.log(appId, 'onClose'),
       onPause: (appId: string) => console.log(appId, 'onPause'),
-      onAuth: async (appId: string) => {
-        console.log(appId, 'onAuth');
+      onAuth: async (appId: string, auth: MiniappCodeChallenge) => {
+        // auth = { codeChallenge, codeChallengeMethod } (PKCE, SDK 1.18.0+).
+        // Both are null unless PKCE is enabled. If set, send them to your
+        // backend when you request the auth code.
+        console.log(appId, 'onAuth', auth);
         try {
           const res = await fetch(
             'https://demo-hostapp.appboxo.com/api/get_auth_code/',

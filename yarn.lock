@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@appboxo/react-native-sdk@1.12.2":
-  version "1.12.2"
-  resolved "https://registry.yarnpkg.com/@appboxo/react-native-sdk/-/react-native-sdk-1.12.2.tgz#df92eae1aec80b03ce28e6cc9435f8f658042c95"
-  integrity sha512-RhFL0eapx/T1esJ0GVSxqm1dpLn2lQfzZpCxk7qTICZsDy7DjUOkFYpn/4LFHkbeEQqdfNRMmzj79jY3669oZA==
+"@appboxo/react-native-sdk@1.18.0":
+  version "1.18.0"
+  resolved "https://registry.yarnpkg.com/@appboxo/react-native-sdk/-/react-native-sdk-1.18.0.tgz#4aa424d5bcae16e9e2563bfded52af4a9e535c31"
+  integrity sha512-E73bGFSPda1/5fLbAMDqqDj3B6rAnAE0WSi5wt7C6zsxAAl1FWeG1tXLwAHG9uEq8U6tnYSDOgKbJouObcXRPw==
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.12.13", "@babel/code-frame@^7.24.7", "@babel/code-frame@^7.27.1":
   version "7.27.1"
